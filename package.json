@@ -1,0 +1,16 @@
+{
+  "name": "threads",
+  "version": "1.0.0",
+  "description": "Node.js está diseñado con un modelo **single-threaded**, lo que significa que por defecto utiliza **un solo hilo de ejecución**.  \r Esto funciona de maravilla para tareas de I/O (entradas/salidas), pero puede convertirse en un cuello de botella cuando se trata de **operaciones CPU-intensivas** como cálculos matemáticos complejos, procesamiento de imágenes o cifrado.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "5.1.0"
+  }
+}
